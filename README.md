@@ -36,6 +36,15 @@ My work is simple to explain: I test websites, apps and networks the way an atta
 
 I also serve as OWASP Coimbatore Chapter Leader, a voluntary community role. OWASP does not endorse any product or service.
 
+## My book
+
+📘 **Essentials of Cyber Security: A Complete Guide for Novice** by Theepika Jayasekaran (ISBN 9798890675323)
+
+- Buy on [Amazon](https://www.amazon.in/dp/B0CGJ47X47)
+- Buy on [Shopsy](https://www.shopsy.in/essentials-cyber-security-complete-guide-novice/p/itm27ac87e54206c?pid=9798890675323)
+- Bulk orders: [info@vetritec.com](mailto:info@vetritec.com)
+- Signed copies are available at my guest lectures (sessions from ₹4,999 in Coimbatore).
+
 ## What I do
 
 **Penetration testing** — web apps, APIs, mobile apps and networks. Manual testing first, then tools. You get a report your developers can actually follow, a fix call, and a free retest.
